@@ -24,4 +24,15 @@ Welcome to the myprivacy wiki!
   - full address in Chinese
   - HKID
 
+# 雪印家庭會員
+- url: http://www.snowbrand.com.hk/family.php?Cat=1
+- preview: <a href="http://http://i.imgur.com/YoMBGQ1.png" target="_blank" alt="Click to enlarge"><img src="http://i.imgur.com/YoMBGQ1.png" height="80" /></a>
+- Info collected
+  - mobile phone
+  - firstname in Chinese
+  - lastname in Chinese
+  - email
+  - full address in Chinese
+  - HKID
+
 
