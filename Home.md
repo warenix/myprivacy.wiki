@@ -34,4 +34,12 @@ Welcome to the myprivacy wiki!
   - email
   - full address in Chinese
 
-
+# 美贊臣
+- url: https://campaign2.meadjohnson.com.hk/bbexpo201708_preg/mem_valid
+- preview: 
+- Info collected
+  - mobile phone
+  - firstname in Chinese
+  - lastname in Chinese
+  - email
+  - address in Chinese
