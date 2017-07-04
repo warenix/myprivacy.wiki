@@ -10,5 +10,18 @@ Welcome to the myprivacy wiki!
   - mobile phone
   - email address
   - full address in Chinese
+  - HKID
+
+# 惠氏媽媽會
+- url: https://www.community.wyethnutrition.hk/Account/Register
+- preview: <a href="http://i.imgur.com/99kIXRY.png" target="_blank" alt="Click to enlarge"><img src="http://i.imgur.com/99kIXRY.png" height="80" /></a>
+- Info collected
+  - mobile phone
+  - firstname in Chinese
+  - lastname in Chinese
+  - email
+  - sex
+  - full address in Chinese
+  - HKID
 
 
