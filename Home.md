@@ -33,6 +33,5 @@ Welcome to the myprivacy wiki!
   - lastname in Chinese
   - email
   - full address in Chinese
-  - HKID
 
 
