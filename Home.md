@@ -9,5 +9,6 @@ Welcome to the myprivacy wiki!
   - fullname in English
   - mobile phone
   - email address
+  - full address in Chinese
 
 
